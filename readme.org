@@ -56,11 +56,21 @@ The text editor lem is the lisp hacker editor, super complete, extensible and ea
 - [[https://github.com/fukamachi/lem-vi-sexp][fukamachi/lem-vi-sexp]]
 - [[https://github.com/mychris/lem-bookmark][mychris/lem-bookmark]]
 - [[https://github.com/mahmoodsh36/organ-mode][mahmoodsh36/organ-mode]]
+- [[https://github.com/koalabs-ai/lem-dirvish][koalabs-ai/lem-dirvish]]
+- [[https://github.com/koalabs-ai/lem-media][koalabs-ai/lem-media]]
+- [[https://github.com/koalabs-ai/lem-which-key][koalabs-ai/lem-which-key]]
+- [[https://github.com/koalabs-ai/lem-vundo][koalabs-ai/lem-vundo]]
+- [[https://github.com/koalabs-ai/lem-expand-region][koalabs-ai/lem-expand-region]]
+- [[https://github.com/koalabs-ai/lem-templates][koalabs-ai/lem-templates]]
+- [[https://github.com/koalabs-ai/lem-modeline][koalabs-ai/lem-modeline]]
+- [[https://github.com/koalabs-ai/lem-avy][koalabs-ai/lem-avy]]
+- [[https://github.com/koalabs-ai/lem-acp][koalabs-ai/lem-acp]]
 
 * Themes
 
 - [[https://github.com/40ants/lem-theme][40ants/lem-theme]]
 - [[https://github.com/40ants/lem-solarized][40ants/lem-solarized]]
+- [[https://github.com/koalabs-ai/lem-themes][koalabs-ai/lem-themes]]
 
 * See Aslo
 
